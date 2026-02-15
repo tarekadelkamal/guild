@@ -1,0 +1,7 @@
+{
+    "Administration": true,
+    "Admin": true,
+    "Patient": true,
+    "Organization": true,
+    "Lookup": true
+}
